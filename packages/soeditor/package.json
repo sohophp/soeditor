@@ -1,6 +1,6 @@
 {
     "name": "@soeditor/editor",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "license": "MIT",
     "description": "Lightweight HTML WYSIWYG editor for website CMS administration.",
     "keywords": [
@@ -87,7 +87,7 @@
     "devDependencies": {
         "@types/node": "^22.18.0",
         "typescript": "^5.9.2",
-        "vite": "7.3.7",
+        "vite": "7.3.8",
         "vitest": "4.1.11"
     }
 }

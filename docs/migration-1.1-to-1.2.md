@@ -1,5 +1,7 @@
 # Migrating from 1.1 to 1.2
 
+For `1.6.1`, update pinned SoEditor packages together. No editor configuration or content migration is required. Applications managing their own Vite installation must update it separately.
+
 The `1.2.0` release is additive and aligns all 24 public packages. Upgrade pinned
 `@soeditor/*` dependencies together. Existing Classic WYSIWYG/Source integrations
 continue to work; video remains an explicit optional plugin.

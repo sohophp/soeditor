@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 — 2026-12-15
+
+- 将开发和构建工具 Vite 更新到 7.3.8，文档站 VitePress 使用 6.4.6，修复 GHSA-p4f5-76q4-ffq7。同步更新 cross-spawn 和 ws。编辑器 API 和保存的 HTML 格式保持不变。
+
 ## Unreleased
 
 ### 变更

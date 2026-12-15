@@ -39,7 +39,7 @@ try {
                 type: 'module',
                 scripts: { build: 'vite build' },
                 dependencies: { '@soeditor/editor': version },
-                devDependencies: { vite: '7.3.7' },
+                devDependencies: { vite: '7.3.8' },
             },
             null,
             4,

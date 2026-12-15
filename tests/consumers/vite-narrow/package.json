@@ -10,7 +10,7 @@
         "@soeditor/presets": "1.0.0"
     },
     "devDependencies": {
-        "vite": "7.3.7"
+        "vite": "7.3.8"
     },
     "scripts": {
         "build": "vite build"

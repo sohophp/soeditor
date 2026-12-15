@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 — 2026-12-15
+
+- Update Vite to 7.3.8 and the VitePress copy to 6.4.6 for GHSA-p4f5-76q4-ffq7. Update cross-spawn and ws in the toolchain.
+
 ## 1.6.0 — 2026-10-24
 
 - Replace the native color dialog with a compact inline spectrum for text, background and highlight colors.
