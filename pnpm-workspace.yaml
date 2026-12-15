@@ -129,6 +129,31 @@ minimumReleaseAgeExclude:
     - '@soeditor/workspace@1.6.0'
     - '@soeditor/wysiwyg@1.6.0'
 
+    - '@soeditor/adapter-sofinder@1.6.1'
+    - '@soeditor/comments@1.6.1'
+    - '@soeditor/core@1.6.1'
+    - '@soeditor/dev-tools@1.6.1'
+    - '@soeditor/engine@1.6.1'
+    - '@soeditor/file-manager@1.6.1'
+    - '@soeditor/html@1.6.1'
+    - '@soeditor/html-tools@1.6.1'
+    - '@soeditor/layout@1.6.1'
+    - '@soeditor/markdown@1.6.1'
+    - '@soeditor/plugin-sdk@1.6.1'
+    - '@soeditor/plugin-tools@1.6.1'
+    - '@soeditor/presets@1.6.1'
+    - '@soeditor/preview@1.6.1'
+    - '@soeditor/projections@1.6.1'
+    - '@soeditor/react@1.6.1'
+    - '@soeditor/revisions@1.6.1'
+    - '@soeditor/rich-text@1.6.1'
+    - '@soeditor/editor@1.6.1'
+    - '@soeditor/source@1.6.1'
+    - '@soeditor/ui@1.6.1'
+    - '@soeditor/vue@1.6.1'
+    - '@soeditor/workspace@1.6.1'
+    - '@soeditor/wysiwyg@1.6.1'
+
 onlyBuiltDependencies:
     - esbuild
     - workerd

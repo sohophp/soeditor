@@ -1,9 +1,13 @@
 ---
 title: 'Changelog'
-description: 'Changes in SoEditor 1.6.0 and the published documentation baseline.'
+description: 'Changes in SoEditor 1.6.1 and the published documentation baseline.'
 ---
 
 # Changelog
+
+## 1.6.1 — 2026-12-15
+
+- Update Vite in the build tools and downloadable examples. Editor APIs and stored HTML are unchanged. Upgrade Vite separately in host applications that manage their own dependency.
 
 ## 1.6.0 — 2026-10-24
 

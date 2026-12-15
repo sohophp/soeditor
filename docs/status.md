@@ -1,8 +1,10 @@
 # SoEditor development status
 
-The `1.6.1` release updates the build and documentation toolchain. See [1.6.1](releases/1.6.1.md).
+## Current release — 2026-12-15
 
-## Current release — 2026-10-24
+The `1.6.1` release updates the build and documentation toolchain. All 24 packages were published through GitHub OIDC and verified on npm. The CDN checks passed. See [1.6.1](releases/1.6.1.md).
+
+## Previous release — 2026-10-24
 
 The `1.6.0` release was published through the protected npm workflow and verified against public npm/CDN endpoints. It adds compact multilingual color controls, HEXA/RGBA/HSVA input, opaque initial drafts, precise hue state and lazy global companions. Bilingual examples and downloads now pin 1.6.0; live `/deployment.json` identifies the deployed documentation commit. See [1.6.0](releases/1.6.0.md).
 

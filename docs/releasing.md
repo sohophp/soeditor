@@ -14,14 +14,10 @@ use an npm identity.
    which creates the `@soeditor` scope, and confirm the publishing identity is
    an owner or member allowed to publish all 24 packages in it.
 3. Create the protected GitHub `npm` environment and require reviewer approval.
-4. Configure an environment-scoped `NPM_TOKEN` using a granular npm token with
-   read/write package access and **Bypass 2FA** enabled. The bypass setting is
-   required for this non-interactive initial publication and is disabled by
-   default when a token is created. Restrict the token to the required package
-   names/scopes where npm's token controls allow it. The initial release token
-   must select **All Packages** so it can create every package in the release.
-   If the token predates the organization, recreate it after joining the
-   organization.
+4. For each of the 24 packages, configure npm Trusted Publishing for the
+   GitHub Actions repository `sohophp/soeditor`, workflow `publish.yml` and
+   environment `npm`. Allow direct publication. Keep the job's `id-token: write`
+   permission and the environment approval. No long-lived npm token is needed.
 5. Enable GitHub private vulnerability reporting for the repository.
 
 No package should be published until all five conditions are true. As a
@@ -35,10 +31,10 @@ similarity policy. Treat that response as a public naming decision: use an
 owner-approved scoped name or complete an npm support appeal, then rerun every
 release gate. Do not keep rotating credentials for a naming-policy rejection.
 
-After the packages exist, configure npm trusted publishing for `publish.yml`
-and the `npm` GitHub environment, verify one release through OIDC, then remove
-the long-lived publishing secret. Until that migration is complete, an OIDC
-exchange warning does not replace the granular token requirement.
+The [1.6.1 release](https://github.com/sohophp/soeditor/actions/runs/49527237549)
+used GitHub OIDC for all 24 packages. If a trust relationship changes, check
+each package before triggering the workflow. Stop on authentication errors
+and check for partially published versions before retrying.
 
 ## Release-line policy
 

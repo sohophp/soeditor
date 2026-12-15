@@ -33,4 +33,4 @@ Dragging and typing update the preview only. Apply color, or press Enter in the 
 
 Use Left/Right for saturation, Up/Down for brightness, Shift for larger steps, and Home/End for the saturation bounds. Sliders retain native keyboard controls. Invalid values show an inline error without changing content or selection. The panel supports dark themes and narrow viewports; picker logic stays lazy until a color menu is first opened.
 
-Available in 1.6.0. Manual screen reader and physical mobile device qualification remain separate.
+Available in 1.6.1. Manual screen reader and physical mobile device qualification remain separate.

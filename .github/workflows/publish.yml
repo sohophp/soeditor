@@ -61,7 +61,6 @@ jobs:
               run: pnpm release:check-registry
             - name: Publish verified packages
               env:
-                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
                   RELEASE_TAG: ${{ inputs.tag }}
               run: pnpm release:publish --tag "$RELEASE_TAG"
             - name: Verify public npm and CDN artifacts

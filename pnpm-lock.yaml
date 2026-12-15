@@ -151,17 +151,17 @@ importers:
   docs/site:
     dependencies:
       '@soeditor/adapter-sofinder':
-        specifier: 1.6.0
-        version: 1.6.0(@soeditor/file-manager@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0)))
+        specifier: 1.6.1
+        version: 1.6.1(@soeditor/file-manager@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1)))
       '@soeditor/file-manager':
-        specifier: 1.6.0
-        version: 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
+        specifier: 1.6.1
+        version: 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
       '@soeditor/presets':
-        specifier: 1.6.0
-        version: 1.6.0(cba879d7c30cd1c7e8f455ce2d7a904d)
+        specifier: 1.6.1
+        version: 1.6.1(d88dd4b35721522755a1872abfca9db9)
       soeditor-release:
-        specifier: npm:@soeditor/editor@1.6.0
-        version: '@soeditor/editor@1.6.0(supports-color@10.2.2)'
+        specifier: npm:@soeditor/editor@1.6.1
+        version: '@soeditor/editor@1.6.1(supports-color@10.2.2)'
       vue:
         specifier: 3.5.42
         version: 3.5.42(typescript@5.9.3)
@@ -173,14 +173,14 @@ importers:
         specifier: 1.62.1
         version: 1.62.1
       '@soeditor/editor':
-        specifier: 1.6.0
-        version: 1.6.0(supports-color@10.2.2)
+        specifier: 1.6.1
+        version: 1.6.1(supports-color@10.2.2)
       '@soeditor/react':
-        specifier: 1.6.0
-        version: 1.6.0(@soeditor/core@1.6.0)(@soeditor/editor@1.6.0(supports-color@10.2.2))(@soeditor/workspace@1.6.0(@soeditor/core@1.6.0))(react@19.2.8)
+        specifier: 1.6.1
+        version: 1.6.1(@soeditor/core@1.6.1)(@soeditor/editor@1.6.1(supports-color@10.2.2))(@soeditor/workspace@1.6.1(@soeditor/core@1.6.1))(react@19.2.8)
       '@soeditor/vue':
-        specifier: 1.6.0
-        version: 1.6.0(@soeditor/core@1.6.0)(@soeditor/editor@1.6.0(supports-color@10.2.2))(@soeditor/workspace@1.6.0(@soeditor/core@1.6.0))(vue@3.5.42(typescript@5.9.3))
+        specifier: 1.6.1
+        version: 1.6.1(@soeditor/core@1.6.1)(@soeditor/editor@1.6.1(supports-color@10.2.2))(@soeditor/workspace@1.6.1(@soeditor/core@1.6.1))(vue@3.5.42(typescript@5.9.3))
       '@types/node':
         specifier: 22.18.0
         version: 22.18.0
@@ -1881,181 +1881,181 @@ packages:
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
     engines: {node: '>=18'}
 
-  '@soeditor/adapter-sofinder@1.6.0':
-    resolution: {integrity: sha512-pfA9lrGrGpdfm0n6SREL09daYmBaZeZPN7idJESHX8WfG4PVF8k4TB1+o1YVzZdEQVcxFl4hSwtGtjQlvrWwQw==}
+  '@soeditor/adapter-sofinder@1.6.1':
+    resolution: {integrity: sha512-IGpoVN3GiinOVuWnYd9pTdkveLWZ/Y4TQLI70syhduIEgDTct/ouVdgnqoYwFdJaNWOj9xWVpjkPxXqcBUk6zQ==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/file-manager': 1.6.0
+      '@soeditor/file-manager': 1.6.1
 
-  '@soeditor/comments@1.6.0':
-    resolution: {integrity: sha512-pXg2ztvJwk3b2XJ2b7JjkwMAlaTlEj2ZdRriMxwNvn1taVABxjGWMJ6V8RZ34ruHu2NHsCTTBCnCRKWdYSmlRw==}
+  '@soeditor/comments@1.6.1':
+    resolution: {integrity: sha512-POiwN18XaT8APWM99tGWt/I9yPxVLinhpTAvNI2pLdGPDuoWfIJ2hw3vlz+eVaQX11e5tZ7CZhb4blf6Ktd3og==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/ui': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/ui': 1.6.1
 
-  '@soeditor/core@1.6.0':
-    resolution: {integrity: sha512-YXQsdGDI7nSTz1LPN66Ztdo7ARcK7CtnS6Z36g9+79Tke37Ulmkp9le9jWdugh5YghwSiwPj4FTog5Dnvxc2aQ==}
+  '@soeditor/core@1.6.1':
+    resolution: {integrity: sha512-UsG4IERjdY4R96QW8nFMdnUIdbtssl5rGQXUlmh5e3btO8DRGsZZcoMh3EyzIm0WyGRVd08isaKIL5yh5FqS0Q==}
     engines: {node: '>=22.14.0 <23'}
 
-  '@soeditor/dev-tools@1.6.0':
-    resolution: {integrity: sha512-3tOC7tsoYxQ5R5GrRMptGKj8MR4Et9ed6bVOk9oPO7nh5p0VBuSE59ydzy8NHLlQ86aib35aFE+8T3lfWinWuw==}
-    engines: {node: '>=22.14.0 <23'}
-    peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/html-tools': 1.6.0
-      '@soeditor/source': 1.6.0
-      '@soeditor/ui': 1.6.0
-
-  '@soeditor/editor@1.6.0':
-    resolution: {integrity: sha512-1L1jHZ/tv7BfBMvomKfN82m3TNyABPyNEfdcVZTo9lOUrvnHdUquVt386XiZW2DXvMMqn/9J009MSXrtWsi6uA==}
-    engines: {node: '>=22.14.0 <23'}
-
-  '@soeditor/engine@1.6.0':
-    resolution: {integrity: sha512-dRCgtGqygvjM9Noj4RsJ/0KxuF93iivatWoYkCshbXMwkMZn4MRi3mCdEeZokgYKuZj3Z9Rh1ko5FUqxcTvgsg==}
+  '@soeditor/dev-tools@1.6.1':
+    resolution: {integrity: sha512-3CGW3uwTA6t4LF9IwEID6ODxD2xvQNlFgp6UyI7aZ49ROqzNdPJVBbth2SeADngBmM5QsZrC6x3CINLKPfqEHA==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/html-tools': 1.6.1
+      '@soeditor/source': 1.6.1
+      '@soeditor/ui': 1.6.1
 
-  '@soeditor/file-manager@1.6.0':
-    resolution: {integrity: sha512-JMvWQr0cgOn8vTgdRGml+yCg36G390ao5gxgjP4LwMbeXTR19Ysq87G4wEuZT9HEP1IrIjf+67DryiYwoRQRpQ==}
+  '@soeditor/editor@1.6.1':
+    resolution: {integrity: sha512-ZzbtXjf3ajZbuX6Qh/BgR7H3nWqcI3bK/fV7TKJWV5iQfJAcAYXkgUlxa2Ojxjkypax07bK6kOLyAmzuP0igMg==}
+    engines: {node: '>=22.14.0 <23'}
+
+  '@soeditor/engine@1.6.1':
+    resolution: {integrity: sha512-VNUnQtjJtvO/Dx0jqJltivgNRjGnvu908fMTk43c5cpVXNSG0YbEqO3WVAslblo/WKIUZrfbb2HuRPNU2oKL3Q==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/rich-text': 1.6.0
-      '@soeditor/ui': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1
 
-  '@soeditor/html-tools@1.6.0':
-    resolution: {integrity: sha512-JihpVUL0FJ5PG9kZP1h0HXI8us88gt0DTcC+OyBvz3Pxd2gBfOMOEdznReNE/etTOE0vY4BofSRndKOVe3TKrg==}
+  '@soeditor/file-manager@1.6.1':
+    resolution: {integrity: sha512-FYjUoUjb+Z2LMyOMp9Y23MV9ZAHGszhrlAuVr4nyBhVWMCzdk2IkQFY1d1tTp7ty9N5SqroQAr7/Z9UwHoSCWQ==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/rich-text': 1.6.1
+      '@soeditor/ui': 1.6.1
 
-  '@soeditor/html@1.6.0':
-    resolution: {integrity: sha512-qYLU8cZxutg+OT68CLLWd76HBV5IjbcwnY5czOK/ccmYAlo9GdCgeIxWqWBtiuHGgfYbw5SkOoHJvX7bR64FOA==}
-    engines: {node: '>=22.14.0 <23'}
-
-  '@soeditor/layout@1.6.0':
-    resolution: {integrity: sha512-WK3Ni7h8TitjBULJVPB5JrGjcA6ubNSM1xWcoiTfaH9iifapYK8z27csf5hfw7Fs4iovnHQnthnc7EtPyZaamA==}
+  '@soeditor/html-tools@1.6.1':
+    resolution: {integrity: sha512-C617ZVfz87wI58/VhEcN7/4MDf5R6CRhv8KTSVA+taje6OkIWfN8eYiv2k/HVladR6elWhlK1xnzRJrRKvIZVg==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
 
-  '@soeditor/markdown@1.6.0':
-    resolution: {integrity: sha512-HsZ0fF6x2GFmXQNV+ITAEfRpooaKMUGwu0ymrrVP6LUzJLNamt6lC3+Tzxjk2cllS4+/nC5Vb8le4UrNyueXXg==}
+  '@soeditor/html@1.6.1':
+    resolution: {integrity: sha512-/V3X0Am3JcuWN8BqFnTKkyPqtjaQGddnRTCjUWQ1VQgO8ihOSswfrY0SZsUND88X8tVT4Pubp+FIrujhaZJ8Pg==}
+    engines: {node: '>=22.14.0 <23'}
+
+  '@soeditor/layout@1.6.1':
+    resolution: {integrity: sha512-rVTlzvQHCXwuxhk9Wfjpex7R0K1AljMq9m831ymSHEPNaNNwcDhbT4Ozry0JEk4jyEF2jwFJj/dGx8eEpiC5nA==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/projections': 1.6.1
 
-  '@soeditor/presets@1.6.0':
-    resolution: {integrity: sha512-Hr0BJNFRgXXpLTYAn3C2t+enQw2+oevj9BHRaWOGP04LdQp5/vA0AbQbpRUbbLXELIKy6oQRCnWNIrBACTV2xQ==}
+  '@soeditor/markdown@1.6.1':
+    resolution: {integrity: sha512-zYvfSu0wqOkLMAoaOnk5jxZ28R3d7nVWPRuxoFznRl2+1zQ836UooUK/Ur2kHRv3lViPxlQEMy1HbIbx6S85FA==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/dev-tools': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/file-manager': 1.6.0
-      '@soeditor/html-tools': 1.6.0
-      '@soeditor/layout': 1.6.0
-      '@soeditor/markdown': 1.6.0
-      '@soeditor/preview': 1.6.0
-      '@soeditor/projections': 1.6.0
-      '@soeditor/rich-text': 1.6.0
-      '@soeditor/source': 1.6.0
-      '@soeditor/ui': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1
 
-  '@soeditor/preview@1.6.0':
-    resolution: {integrity: sha512-LeqGZGMp+wbZX58ybFyFXUZvr2636seFCdYD9Xpxx6sEkIq+gjvz2sumZTUFcqHEa1YjqcZI6cIFmB88+5tUKA==}
+  '@soeditor/presets@1.6.1':
+    resolution: {integrity: sha512-FtGA65f/SFwHgFDysLMxMFnuwK8aeorGeg2VfROsuzg2EO8LsD/HO1wN9WWSRzCV9Bu4T7EnztCHG/SNt7O/bg==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/dev-tools': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/file-manager': 1.6.1
+      '@soeditor/html-tools': 1.6.1
+      '@soeditor/layout': 1.6.1
+      '@soeditor/markdown': 1.6.1
+      '@soeditor/preview': 1.6.1
+      '@soeditor/projections': 1.6.1
+      '@soeditor/rich-text': 1.6.1
+      '@soeditor/source': 1.6.1
+      '@soeditor/ui': 1.6.1
 
-  '@soeditor/projections@1.6.0':
-    resolution: {integrity: sha512-i6iiuTisGKRid+oPyZ7kXZINvrQ52lBH8ITdZmE2KZuYp17leygMjErM1OJgzSYcYlfhD+z/sqZki0hR+w/T7A==}
+  '@soeditor/preview@1.6.1':
+    resolution: {integrity: sha512-3eKLBbfo/k9wcW6AhCwqzMjcIPij2xUFlrZadSFcDPxmg4hhhyE+tVT7h9CSeD7UPkTQaCm2EkoKlqB4JtvToA==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/projections': 1.6.1
 
-  '@soeditor/react@1.6.0':
-    resolution: {integrity: sha512-uwpE2YbvAWXVp8PJIgKJ/5o3nPsxgCcA0ohDAKk+dfvxmkdCNv9hcCfOwi2zJtpZUAJNFTxQeGySIj+NvCdA6A==}
+  '@soeditor/projections@1.6.1':
+    resolution: {integrity: sha512-TAd91SDSrx8Ur+7mqPBO6YN0wC57J8i00PNuUr5k7912YxNtkrfS4+ZlqYwIjgnMWMa/zEDymtjCDEnrstGB8Q==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/editor': 1.6.0
-      '@soeditor/workspace': 1.6.0
+      '@soeditor/core': 1.6.1
+
+  '@soeditor/react@1.6.1':
+    resolution: {integrity: sha512-7x2XXYWSumM8uZzJZTqwPuYUuBdRudRUkH1nk0fuzOvnWXA5/s2vxoM5ASXwyPYRmZNXKBwfEqAN8p0rD7qDqQ==}
+    engines: {node: '>=22.14.0 <23'}
+    peerDependencies:
+      '@soeditor/core': 1.6.1
+      '@soeditor/editor': 1.6.1
+      '@soeditor/workspace': 1.6.1
       react: '>=18.2.0 <20'
     peerDependenciesMeta:
       '@soeditor/editor':
         optional: true
 
-  '@soeditor/revisions@1.6.0':
-    resolution: {integrity: sha512-ybBz7x74p4qy9Kst2Fu7hIjdkJiNIzkSw4/Fq5bkvBI1gq75een2Bxe+Z6j/N9Jbojy/yZ3Ga47tIsxBNpt2zw==}
+  '@soeditor/revisions@1.6.1':
+    resolution: {integrity: sha512-3QeFssAsnsEMpGdEyIiiVtAwAzm/8zNLUkAIewaaDDNW4OeSY+zdkQ0W0adwqQ5zJqExmEG3QJkQp3aL3vO/hQ==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/ui': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/ui': 1.6.1
 
-  '@soeditor/rich-text@1.6.0':
-    resolution: {integrity: sha512-VR4S+D3Bawd65d3h0XZr3wt/hNVMEEfMPttE7Jv4ws+fP3raS0kmN9yBNvUK3mvMbtjqZlCTxDQ+sb4JE1Wrjw==}
+  '@soeditor/rich-text@1.6.1':
+    resolution: {integrity: sha512-c5moPTQTUwl1doGmF4xsX2X0l2Ki+YX0KNXZZf+CZIhgXBgv954Cm3M4rX5K2UD7Lji2Gv2DjdciL3OU9nTYZw==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/html': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/html': 1.6.1
 
-  '@soeditor/source@1.6.0':
-    resolution: {integrity: sha512-LhI9hzVeoOtgQLlP+nt/sA7cRS8RzoNOgMy4XwfHG83GXcLOvCmvnO1YCQhcG5AcoJ/lSro5oNolfkExEkjfpQ==}
+  '@soeditor/source@1.6.1':
+    resolution: {integrity: sha512-NkrXqgc3BAbiNfaXuY69TJUjEQEsrQ6G4qy2CXVKY6JNLQBuuUzGRkZy4FAhPq6VHNlF+1gq3b0jwBFo+0vNLg==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1
 
-  '@soeditor/ui@1.6.0':
-    resolution: {integrity: sha512-YVr+ZwJmG/rnoHw2TvcWL05mNyJUSlKC0EFO/acN4Omm5vr1oeE99hLUe566VvRzCm1s6QQY4ZX1ANaOEB4XHA==}
+  '@soeditor/ui@1.6.1':
+    resolution: {integrity: sha512-MXeXjU/N6LrHuJOZlHFRU9FgxnOdnHGjUZSDDDDcZS/Trrx8nvdFCM9X5b2G/HfhecWK8QYS5qkHE2k4Hd6G/A==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
 
-  '@soeditor/vue@1.6.0':
-    resolution: {integrity: sha512-GwxtipsZhrrxPtkpAmMj46EGDHgX8mG/T3dg9oJDcFuI8OyPLvsCYn5RVA4760Q2VKhWuR0dRiXi9i6DtjD3zQ==}
+  '@soeditor/vue@1.6.1':
+    resolution: {integrity: sha512-jdRC/HWwoAxPZAGwzWrm8yjgzzOSaqJTxj2o71vGDq9j2odc5iwsA9viYkH7MplotiS8/o7C9F+6zs7+OtCf+A==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/editor': 1.6.0
-      '@soeditor/workspace': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/editor': 1.6.1
+      '@soeditor/workspace': 1.6.1
       vue: ^3.5.0
     peerDependenciesMeta:
       '@soeditor/editor':
         optional: true
 
-  '@soeditor/workspace@1.6.0':
-    resolution: {integrity: sha512-olIKp21b5uq5fptndU4Qq8MB/93BX7YCW5JskdsuB7dnMHQO3Bw3soJd+11WfL6b14MQWhNMetdQ4shgK05Rkg==}
+  '@soeditor/workspace@1.6.1':
+    resolution: {integrity: sha512-atp8zGrSAETHQ3fhnVqtQagDw6MzCJgQHxd2caoxals4rMD7a7lb5Ab1wklIemcbeMNFy1ocvfGbJJamDhif6w==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
 
-  '@soeditor/wysiwyg@1.6.0':
-    resolution: {integrity: sha512-7pKduFtx7mL01mbt11aoXt8n0WGeaacu9vwg47aFi8hyqGcj0a3280MzB8xqidBxfZ8aCJjXbz4g/xLUaukySA==}
+  '@soeditor/wysiwyg@1.6.1':
+    resolution: {integrity: sha512-GNXIC3MPDa0S/5E27RLKW3V7KXyk6ex+NOXFzmgLEFw0mJY5jUUOezIiTzhbwyD0T7DlrGPEfVV+/r4bJ288iw==}
     engines: {node: '>=22.14.0 <23'}
     peerDependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1
 
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
@@ -4805,138 +4805,138 @@ snapshots:
 
   '@sindresorhus/is@7.2.0': {}
 
-  '@soeditor/adapter-sofinder@1.6.0(@soeditor/file-manager@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0)))':
+  '@soeditor/adapter-sofinder@1.6.1(@soeditor/file-manager@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1)))':
     dependencies:
-      '@soeditor/file-manager': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
+      '@soeditor/file-manager': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
 
-  '@soeditor/comments@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/comments@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/core@1.6.0': {}
+  '@soeditor/core@1.6.1': {}
 
-  '@soeditor/dev-tools@1.6.0(@soeditor/core@1.6.0)(@soeditor/html-tools@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0))(@soeditor/html@1.6.0)(@soeditor/source@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/dev-tools@1.6.1(@soeditor/core@1.6.1)(@soeditor/html-tools@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1))(@soeditor/html@1.6.1)(@soeditor/source@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/html-tools': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)
-      '@soeditor/source': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/html-tools': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)
+      '@soeditor/source': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/editor@1.6.0(supports-color@10.2.2)':
+  '@soeditor/editor@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@soeditor/adapter-sofinder': 1.6.0(@soeditor/file-manager@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0)))
-      '@soeditor/comments': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/core': 1.6.0
-      '@soeditor/dev-tools': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html-tools@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0))(@soeditor/html@1.6.0)(@soeditor/source@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/file-manager': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html': 1.6.0
-      '@soeditor/html-tools': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)
-      '@soeditor/layout': 1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/markdown': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))(supports-color@10.2.2)
-      '@soeditor/presets': 1.6.0(cba879d7c30cd1c7e8f455ce2d7a904d)
-      '@soeditor/preview': 1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
-      '@soeditor/revisions': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/rich-text': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)
-      '@soeditor/source': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
-      '@soeditor/workspace': 1.6.0(@soeditor/core@1.6.0)
-      '@soeditor/wysiwyg': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
+      '@soeditor/adapter-sofinder': 1.6.1(@soeditor/file-manager@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1)))
+      '@soeditor/comments': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/core': 1.6.1
+      '@soeditor/dev-tools': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html-tools@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1))(@soeditor/html@1.6.1)(@soeditor/source@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/file-manager': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html': 1.6.1
+      '@soeditor/html-tools': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)
+      '@soeditor/layout': 1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/markdown': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))(supports-color@10.2.2)
+      '@soeditor/presets': 1.6.1(d88dd4b35721522755a1872abfca9db9)
+      '@soeditor/preview': 1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
+      '@soeditor/revisions': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/rich-text': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)
+      '@soeditor/source': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
+      '@soeditor/workspace': 1.6.1(@soeditor/core@1.6.1)
+      '@soeditor/wysiwyg': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
     transitivePeerDependencies:
       - supports-color
 
-  '@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/file-manager@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/file-manager@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/rich-text': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/rich-text': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/html-tools@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)':
+  '@soeditor/html-tools@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
       prettier: 3.9.6
 
-  '@soeditor/html@1.6.0':
+  '@soeditor/html@1.6.1':
     dependencies:
       parse5: 8.0.1
 
-  '@soeditor/layout@1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/layout@1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/markdown@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))(supports-color@10.2.2)':
+  '@soeditor/markdown@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))(supports-color@10.2.2)':
     dependencies:
       '@codemirror/lang-markdown': 6.5.2
       '@codemirror/state': 6.7.1
       '@codemirror/view': 6.43.9
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
       codemirror: 6.0.2
       micromark: 4.0.2(supports-color@10.2.2)
       turndown: 7.2.4
     transitivePeerDependencies:
       - supports-color
 
-  '@soeditor/presets@1.6.0(cba879d7c30cd1c7e8f455ce2d7a904d)':
+  '@soeditor/presets@1.6.1(d88dd4b35721522755a1872abfca9db9)':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/dev-tools': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html-tools@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0))(@soeditor/html@1.6.0)(@soeditor/source@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/file-manager': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0))(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html-tools': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)
-      '@soeditor/layout': 1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/markdown': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))(supports-color@10.2.2)
-      '@soeditor/preview': 1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
-      '@soeditor/rich-text': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)
-      '@soeditor/source': 1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/dev-tools': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html-tools@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1))(@soeditor/html@1.6.1)(@soeditor/source@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/file-manager': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1))(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html-tools': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)
+      '@soeditor/layout': 1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/markdown': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))(supports-color@10.2.2)
+      '@soeditor/preview': 1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
+      '@soeditor/rich-text': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)
+      '@soeditor/source': 1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/preview@1.6.0(@soeditor/core@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/preview@1.6.1(@soeditor/core@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/projections@1.6.0(@soeditor/core@1.6.0)':
+  '@soeditor/projections@1.6.1(@soeditor/core@1.6.1)':
     dependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
 
-  '@soeditor/react@1.6.0(@soeditor/core@1.6.0)(@soeditor/editor@1.6.0(supports-color@10.2.2))(@soeditor/workspace@1.6.0(@soeditor/core@1.6.0))(react@19.2.8)':
+  '@soeditor/react@1.6.1(@soeditor/core@1.6.1)(@soeditor/editor@1.6.1(supports-color@10.2.2))(@soeditor/workspace@1.6.1(@soeditor/core@1.6.1))(react@19.2.8)':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/workspace': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/workspace': 1.6.1(@soeditor/core@1.6.1)
       react: 19.2.8
     optionalDependencies:
-      '@soeditor/editor': 1.6.0(supports-color@10.2.2)
+      '@soeditor/editor': 1.6.1(supports-color@10.2.2)
 
-  '@soeditor/revisions@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/ui@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/revisions@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/ui@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/html': 1.6.0
-      '@soeditor/ui': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/html': 1.6.1
+      '@soeditor/ui': 1.6.1(@soeditor/core@1.6.1)
 
-  '@soeditor/rich-text@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)':
+  '@soeditor/rich-text@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html': 1.6.0
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html': 1.6.1
 
-  '@soeditor/source@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/source@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
       '@codemirror/lang-html': 6.4.12
       '@codemirror/language': 6.12.4
@@ -4945,34 +4945,34 @@ snapshots:
       '@codemirror/state': 6.7.1
       '@codemirror/view': 6.43.9
       '@lezer/highlight': 1.2.3
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
       codemirror: 6.0.2
 
-  '@soeditor/ui@1.6.0(@soeditor/core@1.6.0)':
+  '@soeditor/ui@1.6.1(@soeditor/core@1.6.1)':
     dependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
 
-  '@soeditor/vue@1.6.0(@soeditor/core@1.6.0)(@soeditor/editor@1.6.0(supports-color@10.2.2))(@soeditor/workspace@1.6.0(@soeditor/core@1.6.0))(vue@3.5.42(typescript@5.9.3))':
+  '@soeditor/vue@1.6.1(@soeditor/core@1.6.1)(@soeditor/editor@1.6.1(supports-color@10.2.2))(@soeditor/workspace@1.6.1(@soeditor/core@1.6.1))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/workspace': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/workspace': 1.6.1(@soeditor/core@1.6.1)
       vue: 3.5.42(typescript@5.9.3)
     optionalDependencies:
-      '@soeditor/editor': 1.6.0(supports-color@10.2.2)
+      '@soeditor/editor': 1.6.1(supports-color@10.2.2)
 
-  '@soeditor/workspace@1.6.0(@soeditor/core@1.6.0)':
+  '@soeditor/workspace@1.6.1(@soeditor/core@1.6.1)':
     dependencies:
-      '@soeditor/core': 1.6.0
+      '@soeditor/core': 1.6.1
 
-  '@soeditor/wysiwyg@1.6.0(@soeditor/core@1.6.0)(@soeditor/engine@1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0)))(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))':
+  '@soeditor/wysiwyg@1.6.1(@soeditor/core@1.6.1)(@soeditor/engine@1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1)))(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))':
     dependencies:
-      '@soeditor/core': 1.6.0
-      '@soeditor/engine': 1.6.0(@soeditor/core@1.6.0)(@soeditor/html@1.6.0)(@soeditor/projections@1.6.0(@soeditor/core@1.6.0))
-      '@soeditor/html': 1.6.0
-      '@soeditor/projections': 1.6.0(@soeditor/core@1.6.0)
+      '@soeditor/core': 1.6.1
+      '@soeditor/engine': 1.6.1(@soeditor/core@1.6.1)(@soeditor/html@1.6.1)(@soeditor/projections@1.6.1(@soeditor/core@1.6.1))
+      '@soeditor/html': 1.6.1
+      '@soeditor/projections': 1.6.1(@soeditor/core@1.6.1)
 
   '@speed-highlight/core@1.2.24': {}
 
